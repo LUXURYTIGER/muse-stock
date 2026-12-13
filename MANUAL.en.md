@@ -10,6 +10,18 @@ It was first built to match a screenshot, then connected to public Naver Securit
 
 The dashboard runs inside the Muse app. Data storage and quote refresh also run in the Muse environment, so a home-screen shortcut still requires the Muse app.
 
+## Screenshots
+
+The leading-stock screen used as the original reference for building the dashboard. The current version removes the Muse emoticon from the top center and adds the Korea/U.S. switch, dark/light mode, the Trading Value Ranking tab, and squared rounded chips.
+
+![Leading-stock dashboard reference screen](images/dashboard-reference.jpg)
+
+Reference screens used to verify the combined KRX+NXT trading-value basis, exclusion of ETFs, ETNs, and SPACs, and the 50/50 classification.
+
+![Trading value 50/50 reference screen](images/trading-value-50-50-reference.jpg)
+
+![Real-time trading value TOP 100 reference screen](images/trading-value-top100-reference.jpg)
+
 ## 2. Screen Layout
 
 ### 2.1 Header

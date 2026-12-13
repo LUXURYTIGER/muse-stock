@@ -19,6 +19,18 @@ A Muse Space dashboard for screening leading and theme stocks in the Korean and 
 - **Stock details**: news and a link to Naver Securities
 - **Fast button response**: the saved screen is shown immediately while fresh quotes load in the background
 
+## Screenshots
+
+The leading-stock screen used as the original reference for building the dashboard. The current version removes the Muse emoticon from the top center and adds the Korea/U.S. switch, dark/light mode, the Trading Value Ranking tab, and squared rounded chips.
+
+![Leading-stock dashboard reference screen](images/dashboard-reference.jpg)
+
+Reference screens used to verify the combined KRX+NXT trading-value basis, exclusion of ETFs, ETNs, and SPACs, and the 50/50 classification.
+
+![Trading value 50/50 reference screen](images/trading-value-50-50-reference.jpg)
+
+![Real-time trading value TOP 100 reference screen](images/trading-value-top100-reference.jpg)
+
 ## Trading Value Ranking Rule
 
 The default view is today's trading-value ranking from No. 1 to No. 100. Reloading the dashboard always starts with this default view.
