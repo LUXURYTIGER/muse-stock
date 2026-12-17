@@ -17,7 +17,8 @@ A Muse Space dashboard for screening leading and theme stocks in the Korean and 
 - **Auto-refresh**: cycle through 2, 5, and 10 seconds during market hours; 60 seconds when the market is closed
 - **Watchlist stars**: applied immediately when tapped
 - **Stock details**: news and a link to Naver Securities
-- **Fast button response**: the saved screen is shown immediately while fresh quotes load in the background
+- **Fast button response**: a fresh saved screen is shown immediately; if the snapshot is stale, fresh Naver quotes are fetched directly within the request before display
+- **Previous-day ranks**: turning `n/n` on refetches the previous-day ranking, refreshes it every 60 seconds while on, and marks previous-day rank chips in gold
 
 ## Screenshots
 
@@ -40,7 +41,7 @@ If you enter `50`, the button becomes `50/50`. Pressing it keeps only stocks tha
 1. Ranked in the previous day's top 50 by trading value
 2. Ranked in today's top 50 by trading value
 
-The remaining common stocks are sorted by percentage gain, highest first. Each row also shows today's rank, the previous day's rank, and the rank change. Press the button again to return to today's top 100.
+The remaining common stocks are sorted by percentage gain, highest first. Each row also shows today's rank, a gold previous-day rank chip, and the rank change. Turning `n/n` on refetches the previous-day ranking, and it refreshes every 60 seconds while the view stays on. Press the button again to return to today's top 100.
 
 Korean trading value uses the combined KRX+NXT basis and excludes ETFs, ETNs, and SPACs.
 

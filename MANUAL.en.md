@@ -118,7 +118,7 @@ Pressing `50/50` keeps only stocks that meet both conditions:
 
 Common stocks are sorted by percentage gain, highest first, not by trading value.
 
-Each row shows today's rank, the previous day's rank, and the rank change. Press the button again to return to today's top 100.
+Each row shows today's rank, a gold previous-day rank chip, and the rank change. Turning `n/n` on refetches the previous-day ranking, and it refreshes every 60 seconds while the view stays on, so previous-day ranks do not disappear in a screen left open for a long time. Press the button again to return to today's top 100.
 
 The same rule applies to any setting: `30` compares the previous day's top 30 with today's top 30, and `100` compares the previous day's top 100 with today's top 100.
 
@@ -142,7 +142,7 @@ Naver does not provide the actual historical combined KRX+NXT ranking for every 
 
 Where no saved actual ranking exists, the previous day's rank is estimated and labeled on screen as an estimated previous-day rank with a warning. Estimated ranks may differ from the actual previous-day ranking and can affect which stocks remain in the common-stock classification.
 
-The dashboard saves the combined ranking every day at 20:05 KST. From the next trading day, the previous day's rank uses that saved actual ranking.
+The dashboard saves the combined ranking every day at 20:05 KST. From the next trading day, the previous day's rank uses that saved actual ranking. On December 14, 2026, the market-closed display, 60-second closed-market refresh, and the 20:05 ranking save were verified live.
 
 ## 6. Auto-Refresh
 
@@ -176,8 +176,8 @@ The screen shows:
 
 The dashboard no longer waits for dozens of fresh Naver requests after every button tap.
 
-- The saved screen is displayed immediately.
-- Fresh quotes are fetched in the background.
+- A fresh saved screen is displayed immediately.
+- If the snapshot is stale, fresh Naver quotes are fetched directly within the request and saved before display, instead of relying on a background refresh. On first entry, a checking-prices state is shown rather than asserting the old market-closed snapshot.
 - The opposite market and ranking data are prefetched.
 - Watchlist stars update immediately.
 - The countdown no longer redraws the whole list repeatedly.
@@ -262,6 +262,13 @@ No. It is a market-screening aid with data-delay, source-difference, and previou
 - Reduced ranking controls to the number input and `n/n` button
 - Changed market-hours refresh to a 2, 5, and 10 second cycle button
 - Changed chips and buttons to a squared rounded-rectangle shape
+
+### December 14, 2026
+
+- Fixed prices freezing on a stale snapshot: a stale snapshot now triggers a direct in-request Naver quote fetch before display
+- Fixed first entry briefly showing the old market-closed screen: a checking-prices state is shown first
+- Fixed previous-day trading-value ranks not appearing when `n/n` was pressed: the previous-day ranking is refetched whenever the view turns on, refreshes every 60 seconds while on, and previous-day rank chips are highlighted in gold
+- Verified live: market-closed display, 60-second closed-market refresh, and the 20:05 combined ranking save
 
 ## 12. Possible Future Improvements
 
